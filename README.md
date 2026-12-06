@@ -1,5 +1,5 @@
 <p align="center">
-   <img width="500" height="130" src="https://file.garden/au1asPGbEpA_fc0k/Tumblr_l_55997652812333.jpg" />
+   <img width="800" height="230" src="https://file.garden/au1asPGbEpA_fc0k/Tumblr_l_55997652812333.jpg" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-   <img width="235" height="365" src="https://file.garden/au1asPGbEpA_fc0k/Untitled339_20261113202104.png" />
+   <img width="300" height="470" src="https://file.garden/au1asPGbEpA_fc0k/Untitled339_20261113202104.png" />
 </p>
 
 <p align="center">
